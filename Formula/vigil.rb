@@ -1,9 +1,9 @@
 class Vigil < Formula
   desc "Host protection agent that turns changes on a host into findings"
   homepage "https://github.com/hoknie/vigil"
-  url "https://github.com/hoknie/vigil/releases/download/v1.3.1/vigil_1.3.1.macos.universal.tar.gz"
-  version "1.3.1"
-  sha256 "99a92717c880f72e0e882335ceba5b47e76be9bd63209bf7cbc3e6eb0c131c1f"
+  url "https://github.com/hoknie/vigil/releases/download/v1.3.2/vigil_1.3.2.macos.universal.tar.gz"
+  version "1.3.2"
+  sha256 "d015163adb083a55d016c670a04b146b5d71c1e212a4dc7c3e469800701abe54"
   license "Apache-2.0"
 
   depends_on :macos
